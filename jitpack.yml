@@ -5,6 +5,7 @@ install:
    - pwd
    - id -a
    - ls -al
+   - rm -Rfv ~/.m2/
    - unzip local_maven_ranzodium_jni_1.0.3.zip
    - mv -v .m2 ~/
 
